@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "pUH9wLlAXgI5+Ul5jY15uXzQ9wI/YLAjSA44NfsKkRw=",
+  "Source": "PickMeet.Api",
+  "BasePath": "_content/PickMeet.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,219 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|d:\\ky7\\exe\\pic\\pic\\backend\\pickmeet.api\\controllers\\matchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|solutionrelative:controllers\\matchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|d:\\ky7\\exe\\pic\\pic\\backend\\pickmeet.api\\services\\matchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|solutionrelative:services\\matchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|d:\\ky7\\exe\\pic\\pic\\backend\\pickmeet.api\\dtos\\apidtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|solutionrelative:dtos\\apidtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|d:\\ky7\\exe\\pic\\pic\\backend\\pickmeet.api\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|solutionrelative:controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|d:\\ky7\\exe\\pic\\pic\\backend\\pickmeet.api\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|solutionrelative:services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|d:\\ky7\\exe\\pic\\pic\\backend\\pickmeet.api\\models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|solutionrelative:models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|d:\\ky7\\exe\\pic\\pic\\backend\\pickmeet.api\\hubs\\matchhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|solutionrelative:hubs\\matchhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|d:\\ky7\\exe\\pic\\pic\\backend\\pickmeet.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|d:\\ky7\\exe\\pic\\pic\\backend\\pickmeet.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|d:\\ky7\\exe\\pic\\pic\\backend\\pickmeet.api\\services\\swipematchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|solutionrelative:services\\swipematchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|d:\\ky7\\exe\\pic\\pic\\backend\\pickmeet.api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|solutionrelative:services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|d:\\ky7\\exe\\pic\\pic\\backend\\pickmeet.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D28AB386-3F0E-0329-D8C3-18FFCCC78206}|PickMeet.Api.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ChatController.cs",
+              "ToolTip": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "Controllers\\ChatController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T09:05:54.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "Services\\ChatService.cs",
+              "ToolTip": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Services\\ChatService.cs",
+              "RelativeToolTip": "Services\\ChatService.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAiwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T09:05:42.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Entities.cs",
+              "DocumentMoniker": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Models\\Entities.cs",
+              "RelativeDocumentMoniker": "Models\\Entities.cs",
+              "ToolTip": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Models\\Entities.cs",
+              "RelativeToolTip": "Models\\Entities.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAA0wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T08:56:53.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAmwOcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T18:08:35.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAowDAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T17:34:58.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MatchHub.cs",
+              "DocumentMoniker": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Hubs\\MatchHub.cs",
+              "RelativeDocumentMoniker": "Hubs\\MatchHub.cs",
+              "ToolTip": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Hubs\\MatchHub.cs",
+              "RelativeToolTip": "Hubs\\MatchHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T17:34:04.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SwipeMatchService.cs",
+              "DocumentMoniker": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Services\\SwipeMatchService.cs",
+              "RelativeDocumentMoniker": "Services\\SwipeMatchService.cs",
+              "ToolTip": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Services\\SwipeMatchService.cs",
+              "RelativeToolTip": "Services\\SwipeMatchService.cs",
+              "ViewState": "AgIAAHQBAAAAAAAAAAAowI0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T17:08:44.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAiwDUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T16:43:26.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MatchController.cs",
+              "DocumentMoniker": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Controllers\\MatchController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MatchController.cs",
+              "ToolTip": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Controllers\\MatchController.cs",
+              "RelativeToolTip": "Controllers\\MatchController.cs",
+              "ViewState": "AgIAAOsAAAAAAAAAAAAwwPcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T16:40:56.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MatchService.cs",
+              "DocumentMoniker": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Services\\MatchService.cs",
+              "RelativeDocumentMoniker": "Services\\MatchService.cs",
+              "ToolTip": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Services\\MatchService.cs",
+              "RelativeToolTip": "Services\\MatchService.cs",
+              "ViewState": "AgIAACsBAAAAAAAAAAAIwD8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T16:36:57.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Services\\UserService.cs",
+              "ToolTip": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\Services\\UserService.cs",
+              "RelativeToolTip": "Services\\UserService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T16:36:16.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApiDtos.cs",
+              "DocumentMoniker": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\DTOs\\ApiDtos.cs",
+              "RelativeDocumentMoniker": "DTOs\\ApiDtos.cs",
+              "ToolTip": "D:\\Ky7\\EXE\\PIC\\PIC\\backend\\PickMeet.Api\\DTOs\\ApiDtos.cs",
+              "RelativeToolTip": "DTOs\\ApiDtos.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAwEsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T16:25:46.051Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
